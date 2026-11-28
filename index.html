@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fathima Fida — Data Analyst Portfolio. Transforming raw data into meaningful insights through analysis, visualization, and problem-solving." />
+  <meta name="theme-color" content="#17121F" />
+  <title>Fathima Fida | Data Analyst Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Space Grotesk, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Interactive Background & Cursor Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb orb-1" data-parallax="0.03"></div>
+    <div class="bg-orb orb-2" data-parallax="-0.025"></div>
+    <div class="bg-orb orb-3" data-parallax="0.02"></div>
+    <div id="mouse-spotlight" class="mouse-spotlight"></div>
+  </div>
+
+  <!-- Custom Cursor (Automatically hidden on touch devices) -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Fathima Fida Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="37" height="37" rx="10" stroke="url(#ff-grad)" stroke-width="2" />
+            <path d="M11 27V13H20.5M11 20H18.5" stroke="#F5C6A5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M22.5 27V13H30.5M22.5 20H28.5" stroke="#E8A0A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="ff-grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F5C6A5" />
+                <stop offset="1" stop-color="#B66A85" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">Fathima Fida</span>
+          <span class="logo-role">Data Analyst</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-outline magnetic">Let's Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge reveal-hero">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Data Analytics &amp; Business Intelligence</span>
+          </div>
+
+          <h1 class="hero-title reveal-hero">
+            <span class="title-greeting">Hello, I'm</span>
+            <span class="title-name text-gradient">Fathima Fida</span>
+          </h1>
+
+          <div class="hero-subtitle-wrap reveal-hero">
+            <span class="hero-role-label">Data Analyst</span>
+            <span class="role-divider" aria-hidden="true">/</span>
+            <span class="typed-tagline" id="typed-tagline">Python &bull; SQL &bull; Power BI &bull; Tableau</span>
+          </div>
+
+          <p class="hero-description reveal-hero">
+            I transform raw data into meaningful insights through analysis, visualization and problem-solving.
+          </p>
+
+          <div class="hero-cta reveal-hero">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>View My Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <button type="button" id="open-resume-btn" class="btn btn-secondary magnetic">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-socials reveal-hero" aria-label="Social Media Links">
+            <a
+              href="https://linkedin.com/in/fathima-fida-13185b433"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill magnetic"
+              aria-label="Fathima Fida on LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href="https://github.com/fida-saleem"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill magnetic"
+              aria-label="Fathima Fida on GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Large Portrait Photo Showcase -->
+        <div class="hero-visual reveal-hero" data-parallax="0.035">
+          <div class="hero-portrait-showcase">
+            <img
+              src="images/profile.png"
+              alt="Fathima Fida — Data Analyst"
+              class="hero-portrait-img"
+              loading="eager"
+              decoding="async"
+            />
+
+            <!-- Floating Subtle Parallax Badges -->
+            <div class="floating-chip chip-top" data-parallax="-0.05" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>Power BI &bull; Tableau</span>
+            </div>
+            <div class="floating-chip chip-bottom" data-parallax="0.045" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>Python &bull; SQL &bull; Snowflake</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Turning Complexity Into <span class="text-gradient">Clarity</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <div class="about-lead">
+              <p>
+                I am a <strong>BCA graduate</strong> from <strong>Calicut University</strong> and currently pursuing <strong>Data Analytics training at Softronics, Calicut</strong>.
+              </p>
+              <p>
+                I am interested in data analysis, data visualization, data cleaning and discovering meaningful insights from data.
+              </p>
+            </div>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-label">Academic Foundation</span>
+                <span class="highlight-value">BCA, Calicut University</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label">Current Focus</span>
+                <span class="highlight-value">Data Analytics Training, Softronics</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label">Core Interests</span>
+                <span class="highlight-value">Cleaning, EDA &amp; Visualization</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-pillars">
+            <article class="pillar-card glass-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M3 6h18M7 12h10M10 18h4" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Data Cleaning &amp; Preparation</h3>
+              <p>Structuring messy, raw datasets into reliable, analysis-ready tables using Python, SQL, and Power Query.</p>
+            </article>
+
+            <article class="pillar-card glass-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M3 3v18h18" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M7 14l4-4 4 3 5-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Exploratory Analysis</h3>
+              <p>Examining patterns, outliers, and relationships across records to surface clear, evidence-backed observations.</p>
+            </article>
+
+            <article class="pillar-card glass-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="3" width="8" height="8" rx="2" />
+                  <rect x="13" y="3" width="8" height="5" rx="2" />
+                  <rect x="13" y="10" width="8" height="11" rx="2" />
+                  <rect x="3" y="13" width="8" height="8" rx="2" />
+                </svg>
+              </div>
+              <h3>Visual Storytelling</h3>
+              <p>Designing intuitive dashboards in Power BI, Tableau, and Excel so patterns are immediately understandable.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Arsenal</span>
+          <h2 class="section-title">Complete <span class="text-gradient">Skills</span> &amp; Tools</h2>
+          <p class="section-subtitle">
+            Every programming language, library, database, BI platform, and analytical capability in my toolkit.
+          </p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="skills-filter reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-btn" data-filter="libraries" role="tab" aria-selected="false">Python Libraries</button>
+          <button type="button" class="filter-btn" data-filter="database" role="tab" aria-selected="false">Database</button>
+          <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Data Analysis Tools</button>
+          <button type="button" class="filter-btn" data-filter="technical" role="tab" aria-selected="false">Technical Skills</button>
+        </div>
+
+        <div class="skills-categories" id="skills-grid">
+          <!-- Category 1: Programming -->
+          <div class="skill-category-block glass-card reveal" data-category="programming">
+            <div class="category-header">
+              <div class="category-title-wrap">
+                <span class="category-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <h3>Programming</h3>
+              </div>
+              <span class="category-count">1 Skill</span>
+            </div>
+            <div class="skill-cards-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Py</span>
+                <div class="skill-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-meta">Core Scripting &amp; Analytics</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Python Libraries -->
+          <div class="skill-category-block glass-card reveal" data-category="libraries">
+            <div class="category-header">
+              <div class="category-title-wrap">
+                <span class="category-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" stroke-linejoin="round" />
+                    <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <h3>Python Libraries</h3>
+              </div>
+              <span class="category-count">4 Skills</span>
+            </div>
+            <div class="skill-cards-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Pd</span>
+                <div class="skill-info">
+                  <span class="skill-name">Pandas</span>
+                  <span class="skill-meta">DataFrames &amp; Wrangling</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Np</span>
+                <div class="skill-info">
+                  <span class="skill-name">NumPy</span>
+                  <span class="skill-meta">Numerical Computing</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Mp</span>
+                <div class="skill-info">
+                  <span class="skill-name">Matplotlib</span>
+                  <span class="skill-meta">Plotting &amp; Charts</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Sb</span>
+                <div class="skill-info">
+                  <span class="skill-name">Seaborn</span>
+                  <span class="skill-meta">Statistical Graphics</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Database -->
+          <div class="skill-category-block glass-card reveal" data-category="database">
+            <div class="category-header">
+              <div class="category-title-wrap">
+                <span class="category-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <ellipse cx="12" cy="5" rx="8" ry="3" />
+                    <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+                    <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
+                  </svg>
+                </span>
+                <h3>Database</h3>
+              </div>
+              <span class="category-count">2 Skills</span>
+            </div>
+            <div class="skill-cards-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">SQL</span>
+                <div class="skill-info">
+                  <span class="skill-name">SQL</span>
+                  <span class="skill-meta">Relational Query Language</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">My</span>
+                <div class="skill-info">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-meta">Relational DBMS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Data Analysis Tools -->
+          <div class="skill-category-block glass-card reveal" data-category="tools">
+            <div class="category-header">
+              <div class="category-title-wrap">
+                <span class="category-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4 19h16M7 15V9M12 15V5M17 15v-4" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <h3>Data Analysis Tools</h3>
+              </div>
+              <span class="category-count">4 Skills</span>
+            </div>
+            <div class="skill-cards-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Xl</span>
+                <div class="skill-info">
+                  <span class="skill-name">Microsoft Excel</span>
+                  <span class="skill-meta">Spreadsheets &amp; Modeling</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">BI</span>
+                <div class="skill-info">
+                  <span class="skill-name">Power BI</span>
+                  <span class="skill-meta">Interactive BI Dashboards</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Tb</span>
+                <div class="skill-info">
+                  <span class="skill-name">Tableau</span>
+                  <span class="skill-meta">Visual Analytics</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Sf</span>
+                <div class="skill-info">
+                  <span class="skill-name">Snowflake</span>
+                  <span class="skill-meta">Cloud Data Warehouse</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Technical Skills -->
+          <div class="skill-category-block skill-category-wide glass-card reveal" data-category="technical">
+            <div class="category-header">
+              <div class="category-title-wrap">
+                <span class="category-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="12" r="3" />
+                    <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z" />
+                  </svg>
+                </span>
+                <h3>Technical Skills</h3>
+              </div>
+              <span class="category-count">11 Skills</span>
+            </div>
+            <div class="skill-cards-grid technical-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M7 12h10M10 18h4" stroke-linecap="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Data Cleaning</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Data Analysis</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5M4 19h16M8 15l3-4 4 2 4-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Data Visualization</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" stroke-linecap="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Exploratory Data Analysis (EDA)</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 7h12M8 12h12M8 17h12M4 7h.01M4 12h.01M4 17h.01" stroke-linecap="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Data Manipulation</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Dashboard Development</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14M5 12h10M5 17h7" stroke-linecap="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">SQL Queries</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17l6-6-6-6M13 19h7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Data Transformation</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Power Query</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18L10 6l4 8 6-8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">DAX</span>
+                </div>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16" stroke-linecap="round"/></svg>
+                </span>
+                <div class="skill-info">
+                  <span class="skill-name">Pivot Tables</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Featured Work</span>
+          <h2 class="section-title">Data Analytics <span class="text-gradient">Projects</span></h2>
+          <p class="section-subtitle">
+            Interactive dashboards and exploratory data analyses focused on uncovering clear patterns and domain insights.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Crime & Public Safety Analysis -->
+          <article class="project-card glass-card tilt-card reveal">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="project-preview">
+              <div class="preview-header">
+                <span class="preview-label">Power BI &bull; 3 Dashboards</span>
+                <span class="preview-index">01</span>
+              </div>
+              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="12" y="16" width="84" height="88" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.22)" />
+                <circle cx="54" cy="54" r="22" stroke="#B66A85" stroke-width="7" stroke-dasharray="95 45" />
+                <circle cx="54" cy="54" r="22" stroke="#F5C6A5" stroke-width="7" stroke-dasharray="35 105" stroke-dashoffset="-95" />
+                <rect x="30" y="86" width="48" height="6" rx="3" fill="rgba(245, 198, 165, 0.3)" />
+
+                <rect x="108" y="16" width="200" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
+                <path d="M124 82L152 62L182 70L214 42L248 52L288 30" stroke="#E8A0A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="214" cy="42" r="4" fill="#F5C6A5" />
+                <circle cx="288" cy="30" r="4" fill="#B66A85" />
+                <rect x="124" y="90" width="32" height="5" rx="2.5" fill="rgba(232, 160, 168, 0.25)" />
+                <rect x="164" y="90" width="44" height="5" rx="2.5" fill="rgba(232, 160, 168, 0.2)" />
+                <rect x="216" y="90" width="52" height="5" rx="2.5" fill="rgba(182, 106, 133, 0.3)" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tool-tag">Power BI</span>
+                <span class="meta-tag">1.25M Records</span>
+              </div>
+              <h3 class="project-title">Crime &amp; Public Safety Analysis</h3>
+              <p class="project-description">
+                Multi-dashboard analysis of 1.25 million records focusing on crime trends, district-wise crime patterns, repeat hotspots, case status, police response time and financial loss.
+              </p>
+
+              <div class="project-highlights">
+                <span class="highlight-chip">Crime Overview</span>
+                <span class="highlight-chip">Crime Pattern &amp; Hotspot Analysis</span>
+                <span class="highlight-chip">Police &amp; Safety Analysis</span>
+              </div>
+
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="btn btn-project-placeholder magnetic"
+                  data-project-name="Crime & Public Safety Analysis"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  <span>GitHub Project (Placeholder)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Student Analysis Dashboard -->
+          <article class="project-card glass-card tilt-card reveal">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="project-preview">
+              <div class="preview-header">
+                <span class="preview-label">Enrollment &amp; Course BI</span>
+                <span class="preview-index">02</span>
+              </div>
+              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="12" y="16" width="296" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
+                <rect x="30" y="64" width="28" height="28" rx="4" fill="#B66A85" fill-opacity="0.6" />
+                <rect x="70" y="46" width="28" height="46" rx="4" fill="#E8A0A8" fill-opacity="0.75" />
+                <rect x="110" y="34" width="28" height="58" rx="4" fill="#F5C6A5" fill-opacity="0.82" />
+                <rect x="150" y="52" width="28" height="40" rx="4" fill="#B66A85" fill-opacity="0.7" />
+                <rect x="200" y="32" width="90" height="12" rx="4" fill="rgba(245, 198, 165, 0.25)" />
+                <rect x="200" y="54" width="68" height="12" rx="4" fill="rgba(232, 160, 168, 0.22)" />
+                <rect x="200" y="76" width="80" height="12" rx="4" fill="rgba(182, 106, 133, 0.32)" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tool-tag">Excel</span>
+                <span class="tool-tag">Power BI</span>
+              </div>
+              <h3 class="project-title">Student Analysis Dashboard</h3>
+              <p class="project-description">
+                Dashboard analysis focused on student enrollment, courses, branches, student status and monthly enrollment trends.
+              </p>
+
+              <div class="project-highlights">
+                <span class="highlight-chip">Student Enrollment</span>
+                <span class="highlight-chip">Courses &amp; Branches</span>
+                <span class="highlight-chip">Monthly Trends</span>
+              </div>
+
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="btn btn-project-placeholder magnetic"
+                  data-project-name="Student Analysis Dashboard"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  <span>GitHub Project (Placeholder)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Placement Analytics Dashboard -->
+          <article class="project-card glass-card tilt-card reveal">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="project-preview">
+              <div class="preview-header">
+                <span class="preview-label">Recruitment &amp; Placement</span>
+                <span class="preview-index">03</span>
+              </div>
+              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="12" y="16" width="142" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
+                <path d="M28 84C50 82 60 56 80 56C100 56 108 38 136 32" stroke="#F5C6A5" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M28 84C50 82 60 56 80 56C100 56 108 38 136 32V92H28V84Z" fill="rgba(182, 106, 133, 0.22)" />
+
+                <rect x="166" y="16" width="142" height="40" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.2)" />
+                <rect x="180" y="29" width="70" height="6" rx="3" fill="#E8A0A8" fill-opacity="0.65" />
+                <rect x="180" y="40" width="46" height="5" rx="2.5" fill="rgba(245, 198, 165, 0.25)" />
+
+                <rect x="166" y="64" width="142" height="40" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.2)" />
+                <rect x="180" y="77" width="90" height="6" rx="3" fill="#F5C6A5" fill-opacity="0.65" />
+                <rect x="180" y="88" width="56" height="5" rx="2.5" fill="rgba(232, 160, 168, 0.25)" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tool-tag">Excel</span>
+                <span class="tool-tag">Power BI</span>
+              </div>
+              <h3 class="project-title">Placement Analytics Dashboard</h3>
+              <p class="project-description">
+                Analysis of placement records, companies, courses, placement status and overall placement trends.
+              </p>
+
+              <div class="project-highlights">
+                <span class="highlight-chip">Placement Records</span>
+                <span class="highlight-chip">Companies &amp; Courses</span>
+                <span class="highlight-chip">Placement Status</span>
+              </div>
+
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="btn btn-project-placeholder magnetic"
+                  data-project-name="Placement Analytics Dashboard"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  <span>GitHub Project (Placeholder)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Tourism Booking Analysis -->
+          <article class="project-card glass-card tilt-card reveal">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="project-preview">
+              <div class="preview-header">
+                <span class="preview-label">Tableau Visual Dashboard</span>
+                <span class="preview-index">04</span>
+              </div>
+              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Pie Chart Panel -->
+                <rect x="12" y="16" width="90" height="88" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.22)" />
+                <circle cx="57" cy="54" r="21" fill="rgba(182, 106, 133, 0.3)" />
+                <path d="M57 54L57 33A21 21 0 0 1 76 63Z" fill="#F5C6A5" fill-opacity="0.85" />
+                <path d="M57 54L76 63A21 21 0 0 1 40 67Z" fill="#B66A85" fill-opacity="0.88" />
+                <rect x="28" y="86" width="58" height="5" rx="2.5" fill="rgba(245, 198, 165, 0.32)" />
+
+                <!-- Top Destinations Bar + Line Trend -->
+                <rect x="112" y="16" width="196" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
+                <rect x="126" y="30" width="76" height="8" rx="3" fill="#F5C6A5" fill-opacity="0.72" />
+                <rect x="126" y="44" width="60" height="8" rx="3" fill="#E8A0A8" fill-opacity="0.68" />
+                <rect x="126" y="58" width="44" height="8" rx="3" fill="#B66A85" fill-opacity="0.65" />
+                <path d="M126 90L160 80L196 84L232 62L264 46L294 34" stroke="#F5C6A5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="232" cy="62" r="3.5" fill="#E8A0A8" />
+                <circle cx="294" cy="34" r="4" fill="#F5C6A5" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tool-tag">Tableau</span>
+              </div>
+              <h3 class="project-title">Tourism Booking Analysis</h3>
+              <p class="project-description">
+                Tourism booking data analysis and interactive Tableau dashboard covering Total Destinations, Average Trip Duration, Average Booking Lead Time, Average Discount, Add-ons INR by Destination and Booking ID, Top 10 Destination Analysis, Booking Percentage Pie Chart and Line Chart.
+              </p>
+
+              <div class="project-highlights">
+                <span class="highlight-chip">Top 10 Destinations</span>
+                <span class="highlight-chip">Add-ons INR</span>
+                <span class="highlight-chip">Pie &amp; Line Charts</span>
+              </div>
+
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="btn btn-project-placeholder magnetic"
+                  data-project-name="Tourism Booking Analysis"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  <span>GitHub Project (Placeholder)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Spotify Streaming Performance Analysis -->
+          <article class="project-card glass-card tilt-card reveal">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="project-preview">
+              <div class="preview-header">
+                <span class="preview-label">Exploratory Python &amp; SQL</span>
+                <span class="preview-index">05</span>
+              </div>
+              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="12" y="16" width="296" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
+                <!-- Audio/Stream Waveform Bars -->
+                <rect x="34" y="50" width="8" height="24" rx="4" fill="#B66A85" fill-opacity="0.75" />
+                <rect x="50" y="38" width="8" height="48" rx="4" fill="#E8A0A8" fill-opacity="0.88" />
+                <rect x="66" y="44" width="8" height="36" rx="4" fill="#F5C6A5" fill-opacity="0.85" />
+                <rect x="82" y="30" width="8" height="62" rx="4" fill="#E8A0A8" />
+                <rect x="98" y="42" width="8" height="40" rx="4" fill="#B66A85" fill-opacity="0.8" />
+                <rect x="114" y="48" width="8" height="28" rx="4" fill="#F5C6A5" fill-opacity="0.7" />
+
+                <!-- Scatter/Trend Overlay -->
+                <circle cx="164" cy="72" r="5" fill="#E8A0A8" />
+                <circle cx="192" cy="54" r="6" fill="#F5C6A5" />
+                <circle cx="222" cy="64" r="4" fill="#B66A85" />
+                <circle cx="248" cy="40" r="7" fill="#E8A0A8" />
+                <circle cx="280" cy="34" r="5" fill="#F5C6A5" />
+                <path d="M164 72L192 54L222 64L248 40L280 34" stroke="rgba(245, 198, 165, 0.45)" stroke-width="1.8" stroke-dasharray="3 3" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tool-tag">Python</span>
+                <span class="tool-tag">Pandas</span>
+                <span class="tool-tag">NumPy</span>
+                <span class="tool-tag">Matplotlib</span>
+                <span class="tool-tag">Seaborn</span>
+                <span class="tool-tag">SQL</span>
+              </div>
+              <h3 class="project-title">Spotify Streaming Performance Analysis</h3>
+              <p class="project-description">
+                Exploratory data analysis of music streaming performance, artists, genres and streaming trends.
+              </p>
+
+              <div class="project-highlights">
+                <span class="highlight-chip">EDA Workflow</span>
+                <span class="highlight-chip">Artists &amp; Genres</span>
+                <span class="highlight-chip">Streaming Trends</span>
+              </div>
+
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="btn btn-project-placeholder magnetic"
+                  data-project-name="Spotify Streaming Performance Analysis"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  <span>GitHub Project (Placeholder)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Excel Data Analysis & Practical Tasks -->
+          <article class="project-card glass-card tilt-card reveal">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="project-preview">
+              <div class="preview-header">
+                <span class="preview-label">Softronics Training Tasks</span>
+                <span class="preview-index">06</span>
+              </div>
+              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Spreadsheet / Pivot Grid -->
+                <rect x="12" y="16" width="160" height="88" rx="8" fill="rgba(232, 160, 168, 0.07)" stroke="rgba(232, 160, 168, 0.22)" />
+                <rect x="24" y="28" width="136" height="14" rx="4" fill="rgba(182, 106, 133, 0.32)" />
+                <line x1="24" y1="54" x2="160" y2="54" stroke="rgba(232, 160, 168, 0.18)" />
+                <line x1="24" y1="70" x2="160" y2="70" stroke="rgba(232, 160, 168, 0.18)" />
+                <line x1="24" y1="86" x2="160" y2="86" stroke="rgba(232, 160, 168, 0.18)" />
+                <line x1="76" y1="28" x2="76" y2="96" stroke="rgba(232, 160, 168, 0.2)" />
+                <line x1="120" y1="28" x2="120" y2="96" stroke="rgba(232, 160, 168, 0.2)" />
+
+                <!-- Slicers & Chart Card -->
+                <rect x="184" y="16" width="124" height="36" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.2)" />
+                <rect x="196" y="26" width="44" height="16" rx="4" fill="rgba(245, 198, 165, 0.28)" />
+                <rect x="248" y="26" width="48" height="16" rx="4" fill="rgba(182, 106, 133, 0.32)" />
+
+                <rect x="184" y="60" width="124" height="44" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
+                <rect x="200" y="80" width="14" height="16" rx="3" fill="#B66A85" fill-opacity="0.65" />
+                <rect x="222" y="72" width="14" height="24" rx="3" fill="#E8A0A8" fill-opacity="0.78" />
+                <rect x="244" y="68" width="14" height="28" rx="3" fill="#F5C6A5" fill-opacity="0.86" />
+                <rect x="266" y="76" width="14" height="20" rx="3" fill="#B66A85" fill-opacity="0.72" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tool-tag">Microsoft Excel</span>
+                <span class="meta-tag">Softronics Training</span>
+              </div>
+              <h3 class="project-title">Excel Data Analysis &amp; Practical Tasks</h3>
+              <p class="project-description">
+                Practical tasks completed using datasets provided during Data Analytics training at Softronics, covering data cleaning, duplicate removal, Pivot Tables, formulas, Power Query, charts, slicers and dashboard development.
+              </p>
+
+              <div class="project-highlights">
+                <span class="highlight-chip">Power Query &amp; Cleaning</span>
+                <span class="highlight-chip">Pivot Tables &amp; Formulas</span>
+                <span class="highlight-chip">Slicers &amp; Charts</span>
+              </div>
+
+              <div class="project-footer">
+                <button
+                  type="button"
+                  class="btn btn-project-placeholder magnetic"
+                  data-project-name="Excel Data Analysis & Practical Tasks"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  <span>GitHub Project (Placeholder)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-github-banner glass-card reveal">
+          <div>
+            <h3>Explore Code &amp; Future Repositories</h3>
+            <p>Project repository links above are placeholders ready to be connected to individual repositories on GitHub.</p>
+          </div>
+          <a href="https://github.com/fida-saleem" target="_blank" rel="noopener noreferrer" class="btn btn-outline magnetic">
+            <span>Visit GitHub Profile</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION & PRACTICAL DEVELOPMENT ================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="edu-dev-grid">
+          <!-- Education Column -->
+          <div class="edu-column">
+            <div class="section-header reveal">
+              <span class="section-eyebrow">04 / Academic Background</span>
+              <h2 class="section-title">Education</h2>
+            </div>
+
+            <div class="timeline">
+              <article class="timeline-card glass-card reveal">
+                <div class="timeline-node" aria-hidden="true"></div>
+                <span class="timeline-badge">Current Training</span>
+                <h3>Data Analytics Training</h3>
+                <p class="timeline-org">Softronics, Calicut</p>
+                <p class="timeline-desc">
+                  Intensive practical training focused on Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, MySQL, Microsoft Excel, Power BI, Tableau, Snowflake, Power Query, and DAX.
+                </p>
+              </article>
+
+              <article class="timeline-card glass-card reveal">
+                <div class="timeline-node" aria-hidden="true"></div>
+                <span class="timeline-badge">Undergraduate Degree</span>
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p class="timeline-org">Calicut University</p>
+                <p class="timeline-desc">
+                  Built strong foundations in computer applications, programming logic, database concepts, and structured analytical problem-solving.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Practical Learning & Technical Development Column -->
+          <div class="dev-column">
+            <div class="section-header reveal">
+              <span class="section-eyebrow">05 / Experience &amp; Achievements</span>
+              <h2 class="section-title">Practical Learning &amp; <span class="text-gradient">Development</span></h2>
+            </div>
+
+            <div class="dev-cards">
+              <article class="dev-card glass-card reveal">
+                <div class="dev-card-top">
+                  <span class="dev-tag">Hands-On Projects</span>
+                  <span class="dev-step">01</span>
+                </div>
+                <h3>End-to-End Dashboard Creation</h3>
+                <p>
+                  Designed multi-page analytical dashboards across public safety, academic enrollment, and placement datasets using Power BI and Microsoft Excel.
+                </p>
+              </article>
+
+              <article class="dev-card glass-card reveal">
+                <div class="dev-card-top">
+                  <span class="dev-tag">Exploratory Analysis</span>
+                  <span class="dev-step">02</span>
+                </div>
+                <h3>Python &amp; SQL Data Exploration</h3>
+                <p>
+                  Applied Python (Pandas, Matplotlib, Seaborn) alongside SQL queries to clean datasets, examine streaming trends, and surface clear visual findings.
+                </p>
+              </article>
+
+              <article class="dev-card glass-card reveal">
+                <div class="dev-card-top">
+                  <span class="dev-tag">Technical Growth</span>
+                  <span class="dev-step">03</span>
+                </div>
+                <h3>Multi-Platform Analytics Workflow</h3>
+                <p>
+                  Developing cohesive proficiency connecting data transformation (Power Query, SQL, Snowflake), modeling (DAX, Pivot Tables), and visual reporting (Power BI, Tableau).
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow">06 / Get In Touch</span>
+          <h2 class="section-title">Let's Connect &amp; <span class="text-gradient">Collaborate</span></h2>
+          <p class="section-subtitle">
+            Open to entry-level Data Analyst opportunities, collaborative projects, and data-driven discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Channels -->
+          <div class="contact-channels glass-card reveal">
+            <h3>Direct Links</h3>
+            <p class="contact-intro">
+              Reach out through LinkedIn, explore my code on GitHub, or update the email placeholder below.
+            </p>
+
+            <div class="channel-list">
+              <a
+                href="https://linkedin.com/in/fathima-fida-13185b433"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-item"
+              >
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </span>
+                <div class="channel-text">
+                  <span class="channel-label">LinkedIn</span>
+                  <span class="channel-value">linkedin.com/in/fathima-fida-13185b433</span>
+                </div>
+                <span class="channel-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+
+              <a
+                href="https://github.com/fida-saleem"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-item"
+              >
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                </span>
+                <div class="channel-text">
+                  <span class="channel-label">GitHub</span>
+                  <span class="channel-value">github.com/fida-saleem</span>
+                </div>
+                <span class="channel-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+
+              <div class="channel-item email-placeholder-card">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div class="channel-text">
+                  <span class="channel-label">Email (Placeholder)</span>
+                  <span class="channel-value" id="email-placeholder-text">your.email@example.com</span>
+                </div>
+                <button type="button" id="copy-email-btn" class="copy-btn" aria-label="Copy email placeholder">
+                  Copy
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Message Form -->
+          <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="name@company.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about the opportunity or project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full magnetic">
+              <span>Send Message</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <p class="form-note">Note: Configure the email placeholder in index.html &amp; script.js with your live email address.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">FF</span>
+        <div>
+          <p class="footer-name">Fathima Fida</p>
+          <p class="footer-role">Data Analyst</p>
+        </div>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Fathima Fida. All rights reserved.</p>
+
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/fathima-fida-13185b433" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/fida-saleem" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="#home" class="back-to-top" aria-label="Back to top">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= RESUME MODAL ================= -->
+  <div id="resume-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-dialog glass-card">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow">Resume Preview</span>
+          <h2 id="resume-modal-title">Fathima Fida — Data Analyst</h2>
+        </div>
+        <button type="button" id="close-resume-btn" class="modal-close" aria-label="Close resume preview">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="resume-summary-box">
+          <p><strong>Profile:</strong> BCA graduate from Calicut University, currently pursuing Data Analytics training at Softronics, Calicut.</p>
+          <p><strong>Core Stack:</strong> Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, MySQL, Microsoft Excel, Power BI, Tableau, Snowflake, Power Query, DAX, Pivot Tables.</p>
+          <p><strong>Featured Projects:</strong> Crime &amp; Public Safety Analysis, Student Analysis Dashboard, Placement Analytics Dashboard, Spotify Streaming Performance Analysis.</p>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="resume.html" download="Fathima-Fida-Resume.html" class="btn btn-primary magnetic">
+          <span>Download Resume File</span>
+        </a>
+        <a href="resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary magnetic">
+          <span>Open &amp; Print / Save as PDF</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
