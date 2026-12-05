@@ -29,7 +29,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. Smooth Mouse Spotlight & Custom Lavender Cursor (Desktop Only)
+     2. Smooth Mouse Spotlight & Custom Midnight Rose Cursor (Desktop Only)
      ------------------------------------------------------------------------ */
   const cursorDot = document.getElementById("cursor-dot");
   const cursorRing = document.getElementById("cursor-ring");
@@ -295,66 +295,8 @@
   });
 
   /* ------------------------------------------------------------------------
-     11. GitHub Project Placeholder Buttons
+     11. Contact Form Direct Mailto Handler
      ------------------------------------------------------------------------ */
-  document.querySelectorAll(".btn-project-placeholder").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const projectName = btn.dataset.projectName || "this project";
-      showToast(`GitHub repository placeholder for "${projectName}". Add the live repo link when published.`);
-    });
-  });
-
-  /* ------------------------------------------------------------------------
-     12. Resume Modal (Download Resume Button)
-     ------------------------------------------------------------------------ */
-  const openResumeBtn = document.getElementById("open-resume-btn");
-  const closeResumeBtn = document.getElementById("close-resume-btn");
-  const resumeModal = document.getElementById("resume-modal");
-
-  function openModal() {
-    if (!resumeModal) return;
-    resumeModal.hidden = false;
-    closeResumeBtn?.focus();
-  }
-
-  function closeModal() {
-    if (!resumeModal) return;
-    resumeModal.hidden = true;
-    openResumeBtn?.focus();
-  }
-
-  openResumeBtn?.addEventListener("click", openModal);
-  closeResumeBtn?.addEventListener("click", closeModal);
-  resumeModal?.addEventListener("click", (e) => {
-    if (e.target === resumeModal) closeModal();
-  });
-
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && resumeModal && !resumeModal.hidden) {
-      closeModal();
-    }
-  });
-
-  /* ------------------------------------------------------------------------
-     13. Contact Actions (Copy Placeholder Email & Form Validation)
-     ------------------------------------------------------------------------ */
-  const copyEmailBtn = document.getElementById("copy-email-btn");
-  const emailTextEl = document.getElementById("email-placeholder-text");
-
-  copyEmailBtn?.addEventListener("click", async () => {
-    const email = emailTextEl ? emailTextEl.textContent.trim() : "your.email@example.com";
-    try {
-      await navigator.clipboard.writeText(email);
-      copyEmailBtn.textContent = "Copied";
-      showToast(`Copied "${email}" — replace with your personal email address.`);
-      setTimeout(() => {
-        copyEmailBtn.textContent = "Copy";
-      }, 2000);
-    } catch {
-      showToast(`Email placeholder: ${email}`);
-    }
-  });
-
   const contactForm = document.getElementById("contact-form");
   contactForm?.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -371,7 +313,10 @@
       return;
     }
 
-    showToast(`Thank you, ${name}! Replace the placeholder email in index.html to activate direct mail delivery.`);
+    const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${msg}`);
+    window.location.href = `mailto:fidasaleem8906@gmail.com?subject=${subject}&body=${body}`;
+    showToast(`Opening your email app to message fidasaleem8906@gmail.com.`);
     contactForm.reset();
   });
 })();
