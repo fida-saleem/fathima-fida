@@ -77,6 +77,7 @@
         <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#education" class="nav-link">Education</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -117,13 +118,6 @@
                 <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </a>
-
-            <button type="button" id="open-resume-btn" class="btn btn-secondary magnetic">
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-              <span>Download Resume</span>
-            </button>
           </div>
 
           <div class="hero-socials reveal-hero" aria-label="Social Media Links">
@@ -155,16 +149,19 @@
           </div>
         </div>
 
-        <!-- Large Portrait Photo Showcase -->
+        <!-- Large Circular Portrait Photo Showcase -->
         <div class="hero-visual reveal-hero" data-parallax="0.035">
           <div class="hero-portrait-showcase">
-            <img
-              src="images/profile.png"
-              alt="Fathima Fida — Data Analyst"
-              class="hero-portrait-img"
-              loading="eager"
-              decoding="async"
-            />
+            <div class="hero-portrait-ring" aria-hidden="true"></div>
+            <div class="hero-portrait-circle">
+              <img
+                src="images/profile.png"
+                alt="Fathima Fida — Data Analyst"
+                class="hero-portrait-img"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
 
             <!-- Floating Subtle Parallax Badges -->
             <div class="floating-chip chip-top" data-parallax="-0.05" aria-hidden="true">
@@ -199,7 +196,7 @@
           <div class="about-card glass-card reveal">
             <div class="about-lead">
               <p>
-                I am a <strong>BCA graduate</strong> from <strong>Calicut University</strong> and currently pursuing <strong>Data Analytics training at Softronics, Calicut</strong>.
+                I am a BCA graduate from Calicut University and have completed Data Analytics training at Softronics, Calicut.
               </p>
               <p>
                 I am interested in data analysis, data visualization, data cleaning and discovering meaningful insights from data.
@@ -212,12 +209,12 @@
                 <span class="highlight-value">BCA, Calicut University</span>
               </div>
               <div class="highlight-item">
-                <span class="highlight-label">Current Focus</span>
-                <span class="highlight-value">Data Analytics Training, Softronics</span>
+                <span class="highlight-label">Professional Training</span>
+                <span class="highlight-value">Data Analytics, Softronics</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-label">Core Interests</span>
-                <span class="highlight-value">Cleaning, EDA &amp; Visualization</span>
+                <span class="highlight-value">Data Cleaning, EDA &amp; Visualization</span>
               </div>
             </div>
           </div>
@@ -579,207 +576,86 @@
             <div class="project-body">
               <div class="project-tags">
                 <span class="tool-tag">Power BI</span>
-                <span class="meta-tag">1.25M Records</span>
               </div>
               <h3 class="project-title">Crime &amp; Public Safety Analysis</h3>
+              <a
+                href="https://drive.google.com/file/d/1amyN6ZoQfiKiZiQL7n0dimGxXdcqIXa3/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link-btn magnetic"
+              >
+                <span>View Project</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
               <p class="project-description">
-                Multi-dashboard analysis of 1.25 million records focusing on crime trends, district-wise crime patterns, repeat hotspots, case status, police response time and financial loss.
+                Analyzed 1.25 million crime records to identify crime patterns, trends, and public safety insights. Cleaned and transformed data using Power Query and developed three interactive dashboards covering Crime Overview, Crime Pattern &amp; Hotspot Analysis, and Police &amp; Safety Analysis. Analyzed crime severity, case status, hotspots, and incident trends using KPIs, charts, and slicers.
               </p>
-
-              <div class="project-highlights">
-                <span class="highlight-chip">Crime Overview</span>
-                <span class="highlight-chip">Crime Pattern &amp; Hotspot Analysis</span>
-                <span class="highlight-chip">Police &amp; Safety Analysis</span>
-              </div>
-
-              <div class="project-footer">
-                <button
-                  type="button"
-                  class="btn btn-project-placeholder magnetic"
-                  data-project-name="Crime & Public Safety Analysis"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                  <span>GitHub Project (Placeholder)</span>
-                </button>
-              </div>
             </div>
           </article>
 
-          <!-- Project 2: Student Analysis Dashboard -->
+          <!-- Project 2: Softronics Excel Dashboard Project -->
           <article class="project-card glass-card tilt-card reveal">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="project-preview">
               <div class="preview-header">
-                <span class="preview-label">Enrollment &amp; Course BI</span>
+                <span class="preview-label">Microsoft Excel &bull; Dashboard</span>
                 <span class="preview-index">02</span>
               </div>
               <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect x="12" y="16" width="296" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
-                <rect x="30" y="64" width="28" height="28" rx="4" fill="#B66A85" fill-opacity="0.6" />
-                <rect x="70" y="46" width="28" height="46" rx="4" fill="#E8A0A8" fill-opacity="0.75" />
-                <rect x="110" y="34" width="28" height="58" rx="4" fill="#F5C6A5" fill-opacity="0.82" />
-                <rect x="150" y="52" width="28" height="40" rx="4" fill="#B66A85" fill-opacity="0.7" />
-                <rect x="200" y="32" width="90" height="12" rx="4" fill="rgba(245, 198, 165, 0.25)" />
-                <rect x="200" y="54" width="68" height="12" rx="4" fill="rgba(232, 160, 168, 0.22)" />
-                <rect x="200" y="76" width="80" height="12" rx="4" fill="rgba(182, 106, 133, 0.32)" />
+                <rect x="12" y="16" width="160" height="88" rx="8" fill="rgba(232, 160, 168, 0.07)" stroke="rgba(232, 160, 168, 0.22)" />
+                <rect x="24" y="28" width="136" height="14" rx="4" fill="rgba(182, 106, 133, 0.32)" />
+                <line x1="24" y1="54" x2="160" y2="54" stroke="rgba(232, 160, 168, 0.18)" />
+                <line x1="24" y1="70" x2="160" y2="70" stroke="rgba(232, 160, 168, 0.18)" />
+                <line x1="24" y1="86" x2="160" y2="86" stroke="rgba(232, 160, 168, 0.18)" />
+                <line x1="76" y1="28" x2="76" y2="96" stroke="rgba(232, 160, 168, 0.2)" />
+                <line x1="120" y1="28" x2="120" y2="96" stroke="rgba(232, 160, 168, 0.2)" />
+
+                <rect x="184" y="16" width="124" height="36" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.2)" />
+                <rect x="196" y="26" width="44" height="16" rx="4" fill="rgba(245, 198, 165, 0.28)" />
+                <rect x="248" y="26" width="48" height="16" rx="4" fill="rgba(182, 106, 133, 0.32)" />
+
+                <rect x="184" y="60" width="124" height="44" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
+                <rect x="200" y="80" width="14" height="16" rx="3" fill="#B66A85" fill-opacity="0.65" />
+                <rect x="222" y="72" width="14" height="24" rx="3" fill="#E8A0A8" fill-opacity="0.78" />
+                <rect x="244" y="68" width="14" height="28" rx="3" fill="#F5C6A5" fill-opacity="0.86" />
+                <rect x="266" y="76" width="14" height="20" rx="3" fill="#B66A85" fill-opacity="0.72" />
               </svg>
             </div>
 
             <div class="project-body">
               <div class="project-tags">
-                <span class="tool-tag">Excel</span>
-                <span class="tool-tag">Power BI</span>
+                <span class="tool-tag">Microsoft Excel</span>
               </div>
-              <h3 class="project-title">Student Analysis Dashboard</h3>
+              <h3 class="project-title">Softronics Excel Dashboard Project</h3>
+              <a
+                href="https://drive.google.com/file/d/1mxesdSlTRbfqC4zrOH3KCiDKpx5R2ZxK/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link-btn magnetic"
+              >
+                <span>View Project</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
               <p class="project-description">
-                Dashboard analysis focused on student enrollment, courses, branches, student status and monthly enrollment trends.
+                Analyzed the Softronics dataset to identify key trends and patterns. Cleaned and organized raw data using Excel functions and data validation. Developed an interactive Excel dashboard using PivotTables, PivotCharts, and slicers to present key insights.
               </p>
-
-              <div class="project-highlights">
-                <span class="highlight-chip">Student Enrollment</span>
-                <span class="highlight-chip">Courses &amp; Branches</span>
-                <span class="highlight-chip">Monthly Trends</span>
-              </div>
-
-              <div class="project-footer">
-                <button
-                  type="button"
-                  class="btn btn-project-placeholder magnetic"
-                  data-project-name="Student Analysis Dashboard"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                  <span>GitHub Project (Placeholder)</span>
-                </button>
-              </div>
             </div>
           </article>
 
-          <!-- Project 3: Placement Analytics Dashboard -->
+          <!-- Project 3: Spotify Streaming EDA -->
           <article class="project-card glass-card tilt-card reveal">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="project-preview">
               <div class="preview-header">
-                <span class="preview-label">Recruitment &amp; Placement</span>
+                <span class="preview-label">Python Exploratory Analysis</span>
                 <span class="preview-index">03</span>
               </div>
               <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect x="12" y="16" width="142" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
-                <path d="M28 84C50 82 60 56 80 56C100 56 108 38 136 32" stroke="#F5C6A5" stroke-width="2.5" stroke-linecap="round" />
-                <path d="M28 84C50 82 60 56 80 56C100 56 108 38 136 32V92H28V84Z" fill="rgba(182, 106, 133, 0.22)" />
-
-                <rect x="166" y="16" width="142" height="40" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.2)" />
-                <rect x="180" y="29" width="70" height="6" rx="3" fill="#E8A0A8" fill-opacity="0.65" />
-                <rect x="180" y="40" width="46" height="5" rx="2.5" fill="rgba(245, 198, 165, 0.25)" />
-
-                <rect x="166" y="64" width="142" height="40" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.2)" />
-                <rect x="180" y="77" width="90" height="6" rx="3" fill="#F5C6A5" fill-opacity="0.65" />
-                <rect x="180" y="88" width="56" height="5" rx="2.5" fill="rgba(232, 160, 168, 0.25)" />
-              </svg>
-            </div>
-
-            <div class="project-body">
-              <div class="project-tags">
-                <span class="tool-tag">Excel</span>
-                <span class="tool-tag">Power BI</span>
-              </div>
-              <h3 class="project-title">Placement Analytics Dashboard</h3>
-              <p class="project-description">
-                Analysis of placement records, companies, courses, placement status and overall placement trends.
-              </p>
-
-              <div class="project-highlights">
-                <span class="highlight-chip">Placement Records</span>
-                <span class="highlight-chip">Companies &amp; Courses</span>
-                <span class="highlight-chip">Placement Status</span>
-              </div>
-
-              <div class="project-footer">
-                <button
-                  type="button"
-                  class="btn btn-project-placeholder magnetic"
-                  data-project-name="Placement Analytics Dashboard"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                  <span>GitHub Project (Placeholder)</span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 4: Tourism Booking Analysis -->
-          <article class="project-card glass-card tilt-card reveal">
-            <div class="tilt-glare" aria-hidden="true"></div>
-            <div class="project-preview">
-              <div class="preview-header">
-                <span class="preview-label">Tableau Visual Dashboard</span>
-                <span class="preview-index">04</span>
-              </div>
-              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <!-- Pie Chart Panel -->
-                <rect x="12" y="16" width="90" height="88" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.22)" />
-                <circle cx="57" cy="54" r="21" fill="rgba(182, 106, 133, 0.3)" />
-                <path d="M57 54L57 33A21 21 0 0 1 76 63Z" fill="#F5C6A5" fill-opacity="0.85" />
-                <path d="M57 54L76 63A21 21 0 0 1 40 67Z" fill="#B66A85" fill-opacity="0.88" />
-                <rect x="28" y="86" width="58" height="5" rx="2.5" fill="rgba(245, 198, 165, 0.32)" />
-
-                <!-- Top Destinations Bar + Line Trend -->
-                <rect x="112" y="16" width="196" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
-                <rect x="126" y="30" width="76" height="8" rx="3" fill="#F5C6A5" fill-opacity="0.72" />
-                <rect x="126" y="44" width="60" height="8" rx="3" fill="#E8A0A8" fill-opacity="0.68" />
-                <rect x="126" y="58" width="44" height="8" rx="3" fill="#B66A85" fill-opacity="0.65" />
-                <path d="M126 90L160 80L196 84L232 62L264 46L294 34" stroke="#F5C6A5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
-                <circle cx="232" cy="62" r="3.5" fill="#E8A0A8" />
-                <circle cx="294" cy="34" r="4" fill="#F5C6A5" />
-              </svg>
-            </div>
-
-            <div class="project-body">
-              <div class="project-tags">
-                <span class="tool-tag">Tableau</span>
-              </div>
-              <h3 class="project-title">Tourism Booking Analysis</h3>
-              <p class="project-description">
-                Tourism booking data analysis and interactive Tableau dashboard covering Total Destinations, Average Trip Duration, Average Booking Lead Time, Average Discount, Add-ons INR by Destination and Booking ID, Top 10 Destination Analysis, Booking Percentage Pie Chart and Line Chart.
-              </p>
-
-              <div class="project-highlights">
-                <span class="highlight-chip">Top 10 Destinations</span>
-                <span class="highlight-chip">Add-ons INR</span>
-                <span class="highlight-chip">Pie &amp; Line Charts</span>
-              </div>
-
-              <div class="project-footer">
-                <button
-                  type="button"
-                  class="btn btn-project-placeholder magnetic"
-                  data-project-name="Tourism Booking Analysis"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                  <span>GitHub Project (Placeholder)</span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 5: Spotify Streaming Performance Analysis -->
-          <article class="project-card glass-card tilt-card reveal">
-            <div class="tilt-glare" aria-hidden="true"></div>
-            <div class="project-preview">
-              <div class="preview-header">
-                <span class="preview-label">Exploratory Python &amp; SQL</span>
-                <span class="preview-index">05</span>
-              </div>
-              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <rect x="12" y="16" width="296" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
-                <!-- Audio/Stream Waveform Bars -->
                 <rect x="34" y="50" width="8" height="24" rx="4" fill="#B66A85" fill-opacity="0.75" />
                 <rect x="50" y="38" width="8" height="48" rx="4" fill="#E8A0A8" fill-opacity="0.88" />
                 <rect x="66" y="44" width="8" height="36" rx="4" fill="#F5C6A5" fill-opacity="0.85" />
@@ -787,7 +663,6 @@
                 <rect x="98" y="42" width="8" height="40" rx="4" fill="#B66A85" fill-opacity="0.8" />
                 <rect x="114" y="48" width="8" height="28" rx="4" fill="#F5C6A5" fill-opacity="0.7" />
 
-                <!-- Scatter/Trend Overlay -->
                 <circle cx="164" cy="72" r="5" fill="#E8A0A8" />
                 <circle cx="192" cy="54" r="6" fill="#F5C6A5" />
                 <circle cx="222" cy="64" r="4" fill="#B66A85" />
@@ -804,101 +679,128 @@
                 <span class="tool-tag">NumPy</span>
                 <span class="tool-tag">Matplotlib</span>
                 <span class="tool-tag">Seaborn</span>
-                <span class="tool-tag">SQL</span>
               </div>
-              <h3 class="project-title">Spotify Streaming Performance Analysis</h3>
+              <h3 class="project-title">Spotify Streaming EDA</h3>
+              <a
+                href="https://github.com/fida-saleem/EDA-project1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link-btn magnetic"
+              >
+                <span>View Project</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
               <p class="project-description">
-                Exploratory data analysis of music streaming performance, artists, genres and streaming trends.
+                Analyzed 500 Spotify streaming records using Python and Pandas. Performed data cleaning and exploratory data analysis to identify streaming patterns. Created visualizations using Matplotlib and Seaborn to present key insights.
               </p>
-
-              <div class="project-highlights">
-                <span class="highlight-chip">EDA Workflow</span>
-                <span class="highlight-chip">Artists &amp; Genres</span>
-                <span class="highlight-chip">Streaming Trends</span>
-              </div>
-
-              <div class="project-footer">
-                <button
-                  type="button"
-                  class="btn btn-project-placeholder magnetic"
-                  data-project-name="Spotify Streaming Performance Analysis"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                  <span>GitHub Project (Placeholder)</span>
-                </button>
-              </div>
             </div>
           </article>
 
-          <!-- Project 6: Excel Data Analysis & Practical Tasks -->
+          <!-- Project 4: Tourism Booking Analysis -->
           <article class="project-card glass-card tilt-card reveal">
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="project-preview">
               <div class="preview-header">
-                <span class="preview-label">Softronics Training Tasks</span>
-                <span class="preview-index">06</span>
+                <span class="preview-label">Tableau Visual Dashboard</span>
+                <span class="preview-index">04</span>
               </div>
               <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <!-- Spreadsheet / Pivot Grid -->
-                <rect x="12" y="16" width="160" height="88" rx="8" fill="rgba(232, 160, 168, 0.07)" stroke="rgba(232, 160, 168, 0.22)" />
-                <rect x="24" y="28" width="136" height="14" rx="4" fill="rgba(182, 106, 133, 0.32)" />
-                <line x1="24" y1="54" x2="160" y2="54" stroke="rgba(232, 160, 168, 0.18)" />
-                <line x1="24" y1="70" x2="160" y2="70" stroke="rgba(232, 160, 168, 0.18)" />
-                <line x1="24" y1="86" x2="160" y2="86" stroke="rgba(232, 160, 168, 0.18)" />
-                <line x1="76" y1="28" x2="76" y2="96" stroke="rgba(232, 160, 168, 0.2)" />
-                <line x1="120" y1="28" x2="120" y2="96" stroke="rgba(232, 160, 168, 0.2)" />
+                <rect x="12" y="16" width="90" height="88" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.22)" />
+                <circle cx="57" cy="54" r="21" fill="rgba(182, 106, 133, 0.3)" />
+                <path d="M57 54L57 33A21 21 0 0 1 76 63Z" fill="#F5C6A5" fill-opacity="0.85" />
+                <path d="M57 54L76 63A21 21 0 0 1 40 67Z" fill="#B66A85" fill-opacity="0.88" />
+                <rect x="28" y="86" width="58" height="5" rx="2.5" fill="rgba(245, 198, 165, 0.32)" />
 
-                <!-- Slicers & Chart Card -->
-                <rect x="184" y="16" width="124" height="36" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.2)" />
-                <rect x="196" y="26" width="44" height="16" rx="4" fill="rgba(245, 198, 165, 0.28)" />
-                <rect x="248" y="26" width="48" height="16" rx="4" fill="rgba(182, 106, 133, 0.32)" />
-
-                <rect x="184" y="60" width="124" height="44" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
-                <rect x="200" y="80" width="14" height="16" rx="3" fill="#B66A85" fill-opacity="0.65" />
-                <rect x="222" y="72" width="14" height="24" rx="3" fill="#E8A0A8" fill-opacity="0.78" />
-                <rect x="244" y="68" width="14" height="28" rx="3" fill="#F5C6A5" fill-opacity="0.86" />
-                <rect x="266" y="76" width="14" height="20" rx="3" fill="#B66A85" fill-opacity="0.72" />
+                <rect x="112" y="16" width="196" height="88" rx="8" fill="rgba(232, 160, 168, 0.06)" stroke="rgba(232, 160, 168, 0.18)" />
+                <rect x="126" y="30" width="76" height="8" rx="3" fill="#F5C6A5" fill-opacity="0.72" />
+                <rect x="126" y="44" width="60" height="8" rx="3" fill="#E8A0A8" fill-opacity="0.68" />
+                <rect x="126" y="58" width="44" height="8" rx="3" fill="#B66A85" fill-opacity="0.65" />
+                <path d="M126 90L160 80L196 84L232 62L264 46L294 34" stroke="#F5C6A5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="232" cy="62" r="3.5" fill="#E8A0A8" />
+                <circle cx="294" cy="34" r="4" fill="#F5C6A5" />
               </svg>
             </div>
 
             <div class="project-body">
               <div class="project-tags">
-                <span class="tool-tag">Microsoft Excel</span>
-                <span class="meta-tag">Softronics Training</span>
+                <span class="tool-tag">Tableau</span>
               </div>
-              <h3 class="project-title">Excel Data Analysis &amp; Practical Tasks</h3>
+              <h3 class="project-title">Tourism Booking Analysis</h3>
+              <a
+                href="https://github.com/fida-saleem/tourism-tableau"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link-btn magnetic"
+              >
+                <span>View Project</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
               <p class="project-description">
-                Practical tasks completed using datasets provided during Data Analytics training at Softronics, covering data cleaning, duplicate removal, Pivot Tables, formulas, Power Query, charts, slicers and dashboard development.
+                Analyzed tourism booking data to identify booking trends across destinations. Examined travel duration, booking lead time, discounts, and add-on services. Created interactive Tableau dashboards using KPIs, charts, and filters to visualize booking performance.
               </p>
+            </div>
+          </article>
 
-              <div class="project-highlights">
-                <span class="highlight-chip">Power Query &amp; Cleaning</span>
-                <span class="highlight-chip">Pivot Tables &amp; Formulas</span>
-                <span class="highlight-chip">Slicers &amp; Charts</span>
+          <!-- Project 5: NSS Coordination Portal -->
+          <article class="project-card glass-card tilt-card reveal">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="project-preview">
+              <div class="preview-header">
+                <span class="preview-label">MERN Stack &bull; Academic Project</span>
+                <span class="preview-index">05</span>
               </div>
+              <svg class="project-graphic" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="12" y="16" width="88" height="88" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.22)" />
+                <circle cx="56" cy="46" r="12" fill="rgba(245, 198, 165, 0.24)" stroke="#F5C6A5" stroke-width="2" />
+                <path d="M36 84C36 73 45 66 56 66C67 66 76 73 76 84" stroke="#E8A0A8" stroke-width="2.2" stroke-linecap="round" />
 
-              <div class="project-footer">
-                <button
-                  type="button"
-                  class="btn btn-project-placeholder magnetic"
-                  data-project-name="Excel Data Analysis & Practical Tasks"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                  <span>GitHub Project (Placeholder)</span>
-                </button>
+                <rect x="114" y="16" width="90" height="88" rx="8" fill="rgba(232, 160, 168, 0.07)" stroke="rgba(232, 160, 168, 0.2)" />
+                <circle cx="159" cy="46" r="12" fill="rgba(182, 106, 133, 0.28)" stroke="#E8A0A8" stroke-width="2" />
+                <path d="M139 84C139 73 148 66 159 66C170 66 179 73 179 84" stroke="#F5C6A5" stroke-width="2.2" stroke-linecap="round" />
+
+                <rect x="218" y="16" width="90" height="88" rx="8" fill="rgba(232, 160, 168, 0.08)" stroke="rgba(232, 160, 168, 0.22)" />
+                <rect x="234" y="34" width="58" height="10" rx="4" fill="#F5C6A5" fill-opacity="0.72" />
+                <rect x="234" y="54" width="44" height="8" rx="4" fill="#E8A0A8" fill-opacity="0.6" />
+                <rect x="234" y="70" width="52" height="8" rx="4" fill="#B66A85" fill-opacity="0.65" />
+                <rect x="234" y="86" width="38" height="6" rx="3" fill="rgba(245, 198, 165, 0.3)" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="meta-tag">Academic Project</span>
+                <span class="tool-tag">MongoDB</span>
+                <span class="tool-tag">Express.js</span>
+                <span class="tool-tag">React.js</span>
+                <span class="tool-tag">Node.js</span>
               </div>
+              <h3 class="project-title">NSS Coordination Portal</h3>
+              <a
+                href="https://drive.google.com/drive/folders/1pVGAg350_fvwAT0EFOc9YYJcTdCZxqYx?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link-btn magnetic"
+              >
+                <span>View Project</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <p class="project-description">
+                Developed a student-focused application with separate Student, Coordinator, and Admin sections. Implemented role-based access to manage NSS activities, student coordination, and administrative tasks.
+              </p>
             </div>
           </article>
         </div>
 
         <div class="projects-github-banner glass-card reveal">
           <div>
-            <h3>Explore Code &amp; Future Repositories</h3>
-            <p>Project repository links above are placeholders ready to be connected to individual repositories on GitHub.</p>
+            <h3>Explore More on GitHub</h3>
+            <p>Browse additional analytical notebooks, dashboard files, and code repositories on my GitHub profile.</p>
           </div>
           <a href="https://github.com/fida-saleem" target="_blank" rel="noopener noreferrer" class="btn btn-outline magnetic">
             <span>Visit GitHub Profile</span>
@@ -924,7 +826,7 @@
             <div class="timeline">
               <article class="timeline-card glass-card reveal">
                 <div class="timeline-node" aria-hidden="true"></div>
-                <span class="timeline-badge">Current Training</span>
+                <span class="timeline-badge">Completed Training</span>
                 <h3>Data Analytics Training</h3>
                 <p class="timeline-org">Softronics, Calicut</p>
                 <p class="timeline-desc">
@@ -1006,7 +908,7 @@
           <div class="contact-channels glass-card reveal">
             <h3>Direct Links</h3>
             <p class="contact-intro">
-              Reach out through LinkedIn, explore my code on GitHub, or update the email placeholder below.
+              Reach out through LinkedIn, explore my code on GitHub, or send me an email directly.
             </p>
 
             <div class="channel-list">
@@ -1046,7 +948,11 @@
                 <span class="channel-arrow" aria-hidden="true">&nearr;</span>
               </a>
 
-              <div class="channel-item email-placeholder-card">
+              <a
+                href="mailto:fidasaleem8906@gmail.com"
+                class="channel-item email-channel-card"
+                aria-label="Send email to fidasaleem8906@gmail.com"
+              >
                 <span class="channel-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <rect x="3" y="5" width="18" height="14" rx="2" />
@@ -1054,13 +960,11 @@
                   </svg>
                 </span>
                 <div class="channel-text">
-                  <span class="channel-label">Email (Placeholder)</span>
-                  <span class="channel-value" id="email-placeholder-text">your.email@example.com</span>
+                  <span class="channel-label">Email</span>
+                  <span class="channel-value">fidasaleem8906@gmail.com</span>
                 </div>
-                <button type="button" id="copy-email-btn" class="copy-btn" aria-label="Copy email placeholder">
-                  Copy
-                </button>
-              </div>
+                <span class="email-action-pill">Send Email &nearr;</span>
+              </a>
             </div>
           </div>
 
@@ -1074,7 +978,7 @@
 
             <div class="form-group">
               <label for="sender-email">Your Email</label>
-              <input type="email" id="sender-email" name="email" placeholder="name@company.com" required />
+              <input type="email" id="sender-email" name="email" placeholder="Enter your email address" required />
             </div>
 
             <div class="form-group">
@@ -1088,7 +992,9 @@
                 <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </button>
-            <p class="form-note">Note: Configure the email placeholder in index.html &amp; script.js with your live email address.</p>
+            <p class="form-note">
+              Or email directly at <a href="mailto:fidasaleem8906@gmail.com">fidasaleem8906@gmail.com</a>
+            </p>
           </form>
         </div>
       </div>
@@ -1109,42 +1015,13 @@
       <p class="footer-copy">&copy; 2026 Fathima Fida. All rights reserved.</p>
 
       <div class="footer-links">
+        <a href="mailto:fidasaleem8906@gmail.com" aria-label="Email">Email</a>
         <a href="https://linkedin.com/in/fathima-fida-13185b433" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
         <a href="https://github.com/fida-saleem" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
         <a href="#home" class="back-to-top" aria-label="Back to top">Top &uarr;</a>
       </div>
     </div>
   </footer>
-
-  <!-- ================= RESUME MODAL ================= -->
-  <div id="resume-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
-    <div class="modal-dialog glass-card">
-      <div class="modal-header">
-        <div>
-          <span class="section-eyebrow">Resume Preview</span>
-          <h2 id="resume-modal-title">Fathima Fida — Data Analyst</h2>
-        </div>
-        <button type="button" id="close-resume-btn" class="modal-close" aria-label="Close resume preview">&times;</button>
-      </div>
-
-      <div class="modal-body">
-        <div class="resume-summary-box">
-          <p><strong>Profile:</strong> BCA graduate from Calicut University, currently pursuing Data Analytics training at Softronics, Calicut.</p>
-          <p><strong>Core Stack:</strong> Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, MySQL, Microsoft Excel, Power BI, Tableau, Snowflake, Power Query, DAX, Pivot Tables.</p>
-          <p><strong>Featured Projects:</strong> Crime &amp; Public Safety Analysis, Student Analysis Dashboard, Placement Analytics Dashboard, Spotify Streaming Performance Analysis.</p>
-        </div>
-      </div>
-
-      <div class="modal-actions">
-        <a href="resume.html" download="Fathima-Fida-Resume.html" class="btn btn-primary magnetic">
-          <span>Download Resume File</span>
-        </a>
-        <a href="resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary magnetic">
-          <span>Open &amp; Print / Save as PDF</span>
-        </a>
-      </div>
-    </div>
-  </div>
 
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
